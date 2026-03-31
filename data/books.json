@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "title": "Learning Apache Solr",
+    "author": "Nora Lane",
+    "category": "search",
+    "price": 39.99,
+    "published_year": 2022,
+    "in_stock": true,
+    "description": "A practical introduction to Solr indexing and querying with Lucene internals."
+  },
+  {
+    "id": "2",
+    "title": "Lucene in Depth",
+    "author": "Arun Patel",
+    "category": "search",
+    "price": 49.0,
+    "published_year": 2021,
+    "in_stock": true,
+    "description": "Understand analyzers, postings lists, scoring and segment merges."
+  },
+  {
+    "id": "3",
+    "title": "Distributed Search Systems",
+    "author": "Elena Cruz",
+    "category": "architecture",
+    "price": 59.5,
+    "published_year": 2020,
+    "in_stock": false,
+    "description": "Concepts for distributed indexing, sharding, replication and consistency."
+  },
+  {
+    "id": "4",
+    "title": "Search Relevance Engineering",
+    "author": "Leo Kim",
+    "category": "relevance",
+    "price": 44.95,
+    "published_year": 2023,
+    "in_stock": true,
+    "description": "Tuning BM25 relevance, boosting, synonyms and custom query parsers."
+  },
+  {
+    "id": "5",
+    "title": "Modern Information Retrieval",
+    "author": "Mina Das",
+    "category": "theory",
+    "price": 54.25,
+    "published_year": 2019,
+    "in_stock": true,
+    "description": "Covers vector space model, inverted index compression and evaluation metrics."
+  },
+  {
+    "id": "6",
+    "title": "Solr API Cookbook",
+    "author": "David Moss",
+    "category": "search",
+    "price": 42.0,
+    "published_year": 2024,
+    "in_stock": true,
+    "description": "Hands-on examples using Solr REST APIs for schema, documents, and queries."
+  }
+]

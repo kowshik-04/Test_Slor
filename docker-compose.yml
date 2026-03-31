@@ -1,0 +1,14 @@
+services:
+  solr:
+    image: solr:9.7
+    container_name: solr-learning
+    ports:
+      - "8983:8983"
+    command:
+      - solr-precreate
+      - books
+    volumes:
+      - solr_data:/var/solr
+
+volumes:
+  solr_data:
